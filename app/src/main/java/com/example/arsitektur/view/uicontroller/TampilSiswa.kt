@@ -44,4 +44,5 @@ fun TampilSiswa(
                         // Menambahkan garis pembatas antar item
                         Divider(thickness = dimensionResource(id = R.dimen.thickness_divider))
                     }
+                    Spacer(modifier = Modifier.height(dimensionResource(id = R.dimen.spacer_medium)))
                 }
