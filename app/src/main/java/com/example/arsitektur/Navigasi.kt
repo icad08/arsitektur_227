@@ -8,8 +8,15 @@ enum class Navigasi {
 }
 @Composable
 fun SiswaApp(
-    // edit 1 : parameter viewModel
     modifier: Modifier = Modifier,
     viewModel: SiswaViewModel = viewModel(),
     navController: NavHostController = rememberNavController()
-)
+) {
+    Scaffold { isiRuang ->
+        val uiState by viewModel.statusUI.collectAsState()
+
+        NavHost(
+            navController = navController,
+            startDestination = Navigasi.Formulir.name,
+            modifier = Modifier.padding(isiRuang)
+        )
