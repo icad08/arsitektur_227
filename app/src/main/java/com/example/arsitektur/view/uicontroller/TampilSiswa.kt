@@ -32,3 +32,16 @@ fun TampilSiswa(
                     modifier = Modifier.padding(all = dimensionResource(id = R.dimen.padding_medium)),
                     verticalArrangement = Arrangement.spacedBy(space = dimensionResource(id = R.dimen.padding_small))
                 )
+
+                {
+
+                    items.forEach { item ->
+                        Column {
+                            Text(text = item.first.uppercase(), fontSize = 16.sp)
+                            // Menampilkan Isi Data (Value)
+                            Text(text = item.second, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                        }
+                        // Menambahkan garis pembatas antar item
+                        Divider(thickness = dimensionResource(id = R.dimen.thickness_divider))
+                    }
+                }
