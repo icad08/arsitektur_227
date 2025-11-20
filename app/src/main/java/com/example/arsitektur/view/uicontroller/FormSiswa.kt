@@ -1,4 +1,4 @@
-package com.example.arsitektur.view
+package com.example.arsitektur.view.uicontroller
 
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Scaffold
@@ -23,6 +23,12 @@ fun FormSiswa(
     var listData: MutableList<String> = mutableListOf(txtNama,txtAlamat,txtGender)
 
     Scaffold (modifier = Modifier,
-        )
+        topBar = {
+            TopAppBar(
+                title = { Text(text = stringResource(id = R.string.app_name), color = Color.White) },
+                colors = TopAppBarDefaults.mediumTopAppBarColors(containerColor = colorResource(id = R.color.purple_500))
+            )
+        }
+    )
 }
 
