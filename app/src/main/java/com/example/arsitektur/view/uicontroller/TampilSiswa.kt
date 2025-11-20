@@ -45,4 +45,15 @@ fun TampilSiswa(
                         Divider(thickness = dimensionResource(id = R.dimen.thickness_divider))
                     }
                     Spacer(modifier = Modifier.height(dimensionResource(id = R.dimen.spacer_medium)))
+
+
+                    Button(
+                        modifier = Modifier.fillMaxWidth(),
+                        onClick = onBackButtonClicked
+                    ) {
+                        Text(text = stringResource(id = R.string.back))
+                    }
+                }
+            }
+        }
                 }
